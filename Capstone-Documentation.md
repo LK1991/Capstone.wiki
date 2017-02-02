@@ -2,12 +2,12 @@
 
 **Jan 30 week** We put in the weather widget and carousel for both the guy's and girl's pages.
 
-![](file:///C:/Users/Student/Pictures/guys.png)
+![Girls Page](https://github.com/LK1991/Capstone/blob/master/Documentation/girls.png)
 
-![](file:///C:/Users/Student/Pictures/girls.png)
+![Guys Page](https://github.com/LK1991/Capstone/blob/master/Documentation/guys.png)
 
 **February 1 & 2** We got done putting in the outfits into the carousel.
 
-![](file:///C:/Users/Student/Pictures/girlsoutfit.png)
+![Girls Outfits](https://github.com/LK1991/Capstone/blob/master/Documentation/girlsoutfit.png)
 
-![](file:///C:/Users/Student/Pictures/guysoutfit.png)
+![Guys Outfit](https://github.com/LK1991/Capstone/blob/master/Documentation/guysoutfit.png)
