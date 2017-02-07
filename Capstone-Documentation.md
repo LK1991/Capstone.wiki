@@ -13,4 +13,5 @@
 ![Guys Outfit](https://github.com/LK1991/Capstone/blob/master/Documentation/guysoutfit.png)
 
 **Feb 6** Added different body type outfits
+
 ![Girl Plus Outfits](https://github.com/LK1991/Capstone/blob/master/Documentation/plusoutfit.png)
