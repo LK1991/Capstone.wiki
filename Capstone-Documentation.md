@@ -15,3 +15,8 @@
 **Feb 6** Added different body type outfits
 
 ![Girl Plus Outfits](https://github.com/LK1991/Capstone/blob/master/Documentation/plusoutfit.png)
+
+**By Feb 9** Added diverse men clothing
+
+![Diverse](https://github.com/LK1991/Capstone/blob/master/Documentation/dfghj.png)
+
