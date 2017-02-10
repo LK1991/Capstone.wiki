@@ -16,7 +16,7 @@
 
 ![Girl Plus Outfits](https://github.com/LK1991/Capstone/blob/master/Documentation/plusoutfit.png)
 
-**By Feb 9** Added diverse men clothing (different colors)
+**By Feb 9** Added diverse men clothing (different colors, less ripped jeans)
 
 ![Diverse](https://github.com/LK1991/Capstone/blob/master/Documentation/dfghj.png)
 
