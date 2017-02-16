@@ -20,3 +20,4 @@
 
 ![Diverse](https://github.com/LK1991/Capstone/blob/master/Documentation/dfghj.png)
 
+**Checkup 3 Feb 14** We said we were going to add the links and the descriptions but since the week is so short, we're just going to do the links.
