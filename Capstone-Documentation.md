@@ -23,3 +23,4 @@
 **Checkup 3 Feb 14** We said we were going to add the links and the descriptions but since the week is so short, we're just going to do the links.
 
 **By Feb 16** We finished putting links for the girls.
+![Links](https://github.com/LK1991/Capstone/blob/master/Documentation/girlinks.png)
