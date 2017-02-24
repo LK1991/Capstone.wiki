@@ -27,3 +27,7 @@
 
 **Also by Feb 16** We Finished putting links for the guys' outfits.
 ![Links](https://github.com/LK1991/Capstone/blob/master/Documentation/guylinks.png)
+
+**By Feb 24** Descriptions done for each outfit men and women
+![Girls](https://github.com/LK1991/Capstone/blob/master/Documentation/desc.png)
+![Guys](https://github.com/LK1991/Capstone/blob/master/Documentation/desc2.png)
