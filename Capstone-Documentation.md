@@ -31,3 +31,5 @@
 **By Feb 24** Descriptions done for each outfit men and women
 ![Girls](https://github.com/LK1991/Capstone/blob/master/Documentation/desc.png)
 ![Guys](https://github.com/LK1991/Capstone/blob/master/Documentation/desc2.png)
+
+**Fixed the Proposal** [Proposal](https://github.com/LK1991/Capstone/blob/master/Documentation/Proposal%20-%20Google%20Docs.pdf)
