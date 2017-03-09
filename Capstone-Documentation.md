@@ -33,3 +33,7 @@
 ![Guys](https://github.com/LK1991/Capstone/blob/master/Documentation/desc2.png)
 
 **Fixed the Proposal** [Proposal](https://github.com/LK1991/Capstone/blob/master/Documentation/Proposal%20-%20Google%20Docs.pdf)
+
+**By Feb 9** We added a review box on both pages
+![Girls Review Box](https://github.com/LK1991/Capstone/blob/master/Documentation/reviewgirls.png)
+![Guys Review Box](https://github.com/LK1991/Capstone/blob/master/Documentation/reviewguys.png)
