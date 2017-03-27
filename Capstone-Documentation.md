@@ -37,3 +37,7 @@
 **By Feb 9** We added a review box on both pages
 ![Girls Review Box](https://github.com/LK1991/Capstone/blob/master/Documentation/reviewgirls.png)
 ![Guys Review Box](https://github.com/LK1991/Capstone/blob/master/Documentation/reviewguys.png)
+
+**March 27** We added a login and register page
+![Register Page](https://github.com/LK1991/Capstone/blob/master/Documentation/register.png)
+![Login Page](https://github.com/LK1991/Capstone/blob/master/Documentation/login.png)
