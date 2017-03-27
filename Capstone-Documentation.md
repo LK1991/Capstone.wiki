@@ -41,3 +41,4 @@
 **March 27** We added a login and register page
 ![Register Page](https://github.com/LK1991/Capstone/blob/master/Documentation/register.png)
 ![Login Page](https://github.com/LK1991/Capstone/blob/master/Documentation/login.png)
+![Home Buttons](https://github.com/LK1991/Capstone/blob/master/Documentation/home.png)
