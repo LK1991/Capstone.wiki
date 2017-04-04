@@ -42,3 +42,6 @@
 ![Register Page](https://github.com/LK1991/Capstone/blob/master/Documentation/register.png)
 ![Login Page](https://github.com/LK1991/Capstone/blob/master/Documentation/login.png)
 ![Home Buttons](https://github.com/LK1991/Capstone/blob/master/Documentation/home.png)
+
+**April 4** Got the weather API for both pages and will use the temperature variable to automatically pick one outfit for that weather condition
+![API](https://github.com/LK1991/Capstone/blob/master/Documentation/api.png)
