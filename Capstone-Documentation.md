@@ -45,3 +45,7 @@
 
 **April 4** Got the weather API for both pages and will use the temperature variable to automatically pick one outfit for that weather condition
 ![API](https://github.com/LK1991/Capstone/blob/master/Documentation/api.png)
+
+**April 13** I made it so that certain outfits show for each temperature and I also did that for the captions. It took a long time to get that set up in the js files but I figured it out.
+![Custom Outfits for Girls](https://github.com/LK1991/Capstone/blob/master/Documentation/grils3.png)
+![Custom Outfits for Guys](https://github.com/LK1991/Capstone/blob/master/Documentation/guys3.png)
