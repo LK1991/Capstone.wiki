@@ -49,3 +49,7 @@
 **April 13** I made it so that certain outfits show for each temperature and I also did that for the captions. It took a long time to get that set up in the js files but I figured it out. You can't see the captions in the pictures but I don't want to upload more pictures so just trust that it's there.
 ![Custom Outfits for Girls](https://github.com/LK1991/Capstone/blob/master/Documentation/grils3.png)
 ![Custom Outfits for Guys](https://github.com/LK1991/Capstone/blob/master/Documentation/guys3.png)
+
+**April 18** I also did the above for the links. So now the correct links show up for the outfits chosen based on the weather.
+![The Girls' Links](https://github.com/LK1991/Capstone/blob/master/Documentation/girlslink.png)
+![The Guys' Links](https://github.com/LK1991/Capstone/blob/master/Documentation/guyslink.png)
